@@ -1,0 +1,8 @@
+{
+  "title": "Cinder training code",
+  "id": "dajinbuu/cinder-code",
+  "subtitle": "",
+  "description": "Cinder: a small GPT trained from scratch on TinyStories. Code for the cinder-tiny tokenized corpus.",
+  "isPrivate": false,
+  "licenses": [{"name": "MIT"}]
+}

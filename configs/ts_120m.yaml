@@ -1,0 +1,10 @@
+run_name: ts_120m
+data: /kaggle/input/cinder-tiny/train.bin
+val:  /kaggle/input/cinder-tiny/val.bin
+out:  /kaggle/working/runs
+model: {n_layer: 16, n_head: 12, n_embd: 768, ctx: 1024, vocab: 4096}
+train: {batch: 8, grad_accum: 16, lr: 6.0e-4, min_lr: 6.0e-5, warmup: 1000,
+        max_steps: 19000, weight_decay: 0.1, grad_clip: 1.0, log_every: 10}
+ckpt_every: 1000
+eval_every: 1000
+eval_iters: 50

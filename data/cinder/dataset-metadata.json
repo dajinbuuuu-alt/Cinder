@@ -1,0 +1,12 @@
+{
+  "title": "Cinder tiny tokenized",
+  "id": "dajinbuu/cinder-tiny",
+  "subtitle": "TinyStoriesV2-GPT4 tokenized to uint16, vocab 4096",
+  "description": "TinyStoriesV2-GPT4 tokenized with a 4096-token BPE tokenizer into flat uint16 arrays. train.bin 561,860,727 tokens, val.bin 2,823,420 tokens. Use with the cinder-code training package.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ]
+}

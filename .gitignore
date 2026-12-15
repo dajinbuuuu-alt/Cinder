@@ -1,0 +1,20 @@
+# secrets — Kaggle API token (never commit)
+kaggle.json
+.env
+.kaggle/
+
+# data + weights (bins are ~1.1 GB; keep dataset-metadata.json only)
+data/**/*.bin
+data/**/*.npy
+data/**/tokenizer.json
+data/raw/
+runs/
+*.pt
+*.pth
+wandb/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

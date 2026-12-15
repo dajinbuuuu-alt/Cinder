@@ -1,0 +1,11 @@
+run_name: smoke
+# These paths are for Kaggle. For local CPU testing point them at local files.
+data: /kaggle/input/cinder-tiny/train.bin
+val:  /kaggle/input/cinder-tiny/val.bin
+out:  /kaggle/working/runs
+model: {n_layer: 4, n_head: 4, n_embd: 256, ctx: 256, vocab: 4096}
+train: {batch: 32, grad_accum: 1, lr: 6.0e-4, min_lr: 6.0e-5, warmup: 100, max_steps: 50,
+        weight_decay: 0.1, grad_clip: 1.0, log_every: 10}
+ckpt_every: 25
+eval_every: 25
+eval_iters: 10
